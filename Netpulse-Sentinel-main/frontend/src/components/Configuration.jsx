@@ -67,7 +67,6 @@ export const Configuration = ({ settings, onSave }) => {
             />
             <span className="text-xs text-slate-500">Valor entre 0 y 1 (e.g. 0.1 = 10%)</span>
           </label>
-
           <label className="block">
             <span className="text-sm text-slate-300">Límite de eventos</span>
             <input
